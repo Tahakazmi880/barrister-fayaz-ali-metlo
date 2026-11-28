@@ -158,6 +158,11 @@
         transform: rotate(-4deg); margin-bottom: 0.4rem;
       }
       .hero-note .arr { display: inline-block; transform: rotate(14deg) translateY(4px); font-size: 1.3rem; }
+      .sindhi-band { text-align: center; padding: 1.15rem 0 0.15rem; }
+      .sindhi-band .sd { font-size: clamp(1.8rem, 5.6vw, 2.5rem); font-weight: 800; color: var(--red); font-family: "Noto Naskh Arabic", "Traditional Arabic", serif; }
+      .sindhi-band .dia { color: var(--gold); font-size: 0.95rem; margin: 0 0.8rem; vertical-align: middle; }
+      .sindhi-side { float: right; margin: 0.35rem 0 0.7rem 1.1rem; text-align: center; color: var(--red); font-weight: 800; font-size: clamp(1.8rem, 5.8vw, 2.5rem); line-height: 1.35; font-family: "Noto Naskh Arabic", "Traditional Arabic", serif; }
+      @media (max-width: 420px) { .sindhi-side { font-size: 1.5rem; margin-left: 0.7rem; } }
       .hero-eyebrow {
         display: inline-flex; align-items: center; gap: 0.6rem;
         border: 1px solid rgba(168, 126, 38, 0.65); color: var(--gold);
@@ -580,10 +585,12 @@
       <!-- HERO -->
       <section class="hero">
         <div class="ajrak-strip" aria-hidden="true"></div>
+        <div class="wrap sindhi-band"><span class="dia" aria-hidden="true">&#9670;</span><span class="sd" lang="sd" dir="rtl">ايڪ سنڌ</span><span class="dia" aria-hidden="true">&#9670;</span></div>
         <div class="wrap hero-grid">
           <div class="hero-copy">
             <span class="hand hero-note" data-hero>Meet the Barrister <span class="arr">&#8595;</span></span><br />
             <span class="hero-eyebrow" data-hero><span class="dot"></span> Advocate High Court of Sindh · Karachi</span>
+            <div class="sindhi-side" lang="sd" dir="rtl">ايڪ آواز</div>
             <h1 aria-label="Barrister Fayaz Ali Metlo">
               <span class="line"><span data-line>Barrister</span></span>
               <span class="line"><span data-line>Fayaz Ali <span class="gold">Metlo</span></span></span>
