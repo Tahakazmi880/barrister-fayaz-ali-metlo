@@ -687,3 +687,11 @@
         .pledge .p-img img, .pledge .p-img::after, .pledge .p-ic { transition: none; }
         html.anim .pledges .pledge.in .p-ic { animation: none; }
       }
+
+/* Breadcrumbs and footer bottom bar */
+.crumbs{display:flex;align-items:center;gap:.55rem;font-size:.85rem;letter-spacing:.03em;margin-bottom:.5rem}
+.crumbs a{color:#9e1b23;text-decoration:none;font-weight:700}
+.crumbs a:hover{text-decoration:underline}
+.c-sep{color:#8a8378}
+.c-cur{color:#8a8378}
+.f-bottom{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;justify-content:space-between;align-items:center;padding:1rem 0 1.25rem;border-top:1px solid rgba(201,161,91,.35);font-size:.86rem;color:rgba(255,255,255,.75)}
