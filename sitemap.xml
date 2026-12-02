@@ -156,4 +156,18 @@
         <image:title>Video: MIM News coverage of Barrister Fayaz Ali Metlo campaign</image:title>
       </image:image>
   </url>
+  <url>
+    <loc>https://www.barristerfayazalimetlo.com/election-2027.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+      <image:image>
+        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/kba-elections-2027-general-secretary-final-candidates-list.webp</image:loc>
+        <image:title>Karachi Bar Association final list of candidates, General Elections of KBA 2027: Barrister Fayaz Ali Metlo at Serial No. 1 for General Secretary</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-poster.webp</image:loc>
+        <image:title>Official campaign poster of Barrister Fayaz Ali Metlo for General Secretary, Karachi Bar Association, KBA Elections 2027</image:title>
+      </image:image>
+  </url>
 </urlset>
