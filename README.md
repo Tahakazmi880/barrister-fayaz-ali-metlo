@@ -21,3 +21,5 @@ vercel.json         Cache and security headers
 ```
 
 Hosted on Vercel, deployed from the main branch.
+
+Site updated 2 Dec 2026: KBA Elections 2027 final candidates table added.
