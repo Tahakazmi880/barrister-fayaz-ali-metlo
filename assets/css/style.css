@@ -52,7 +52,7 @@
         font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased;
         overflow-x: hidden;
       }
-      img { max-width: 100%; display: block; background: #f1e8d2; }
+      img { max-width: 100%; height: auto; display: block; background: #f1e8d2; }
       iframe, video { max-width: 100%; }
       a { color: var(--red); }
       h1, h2, h3, .serif { font-family: "Playfair Display", Georgia, serif; }
@@ -474,7 +474,7 @@
       .support-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 2.8rem; align-items: center; margin-top: 1.9rem; }
       @media (max-width: 920px) { .support-grid { grid-template-columns: 1fr; } }
       .poster-frame { max-width: 440px; margin-inline: auto; width: 100%; transform: rotate(-1.2deg); position: relative; }
-      .poster-frame img { box-shadow: var(--shadow); width: 100%; border: 10px solid transparent; border-image: url("../img/ajrak-pattern.webp") 60 repeat; }
+      .poster-frame img { box-shadow: var(--shadow); width: 100%; height: auto; border: 10px solid transparent; border-image: url("../img/ajrak-pattern.webp") 60 repeat; }
       .poster-frame .tape { top: -14px; left: 50%; margin-left: -59px; transform: rotate(3deg); z-index: 2; }
       .poster-frame figcaption { text-align: center; margin-top: 0.9rem; color: var(--ink-2); font-size: 1.4rem; }
       .phone-big {
