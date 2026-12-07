@@ -91,6 +91,13 @@
       </div>
     </header>
       <main id="top">
+      <style>
+      .ticker{overflow:hidden;background:#c0272d;color:#fff;white-space:nowrap;}
+      .ticker-track{display:inline-block;padding:0.55rem 0;font-weight:800;letter-spacing:0.05em;font-size:0.9rem;animation:tickmove 30s linear infinite;will-change:transform;}
+      @keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+      @media (prefers-reduced-motion: reduce){.ticker-track{animation:none}}
+      </style>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>LATEST COVERAGE: Tough contest expected for General Secretary &middot; Fayaz Metlo vs Saeed Shahzad &middot; Election Day: Saturday, 19 December &middot; Serial No. 1: Barrister Fayaz Ali Metlo &middot; Vote &amp; Support &middot;&nbsp;</span><span>LATEST COVERAGE: Tough contest expected for General Secretary &middot; Fayaz Metlo vs Saeed Shahzad &middot; Election Day: Saturday, 19 December &middot; Serial No. 1: Barrister Fayaz Ali Metlo &middot; Vote &amp; Support &middot;&nbsp;</span></div></div>
         <div class="ajrak-strip" aria-hidden="true"></div>
         <div class="wrap" style="padding-top:2.4rem;">
           <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="c-sep">›</span><span class="c-cur">KBA Elections 2027</span></nav>
@@ -125,6 +132,7 @@
             </div>
             <figure class="poster-frame" data-reveal style="max-width:540px;margin:2rem auto 0;">
               <span class="tape" aria-hidden="true"></span>
+              <span style="position:absolute;top:16px;right:14px;z-index:3;color:#c0272d;border:3px solid #c0272d;border-radius:8px;padding:0.3rem 0.7rem;font-weight:800;font-size:0.8rem;letter-spacing:0.14em;transform:rotate(6deg);background:rgba(255,255,255,.78);">IN THE MEDIA</span>
               <img src="assets/img/media-coverage-kba-elections.webp" alt="News graphic for the Karachi Bar Association elections on 19 December, showing Barrister Fayaz Ali Metlo and Muhammad Saeed Shahzad, with Sindhi text reporting an expected tough contest between them for the office of General Secretary" width="1920" height="1735" loading="lazy" />
               <figcaption class="hand">Fayaz Metlo and Saeed Shahzad, the expected contest for General Secretary</figcaption>
             </figure>
