@@ -180,6 +180,7 @@
             <span class="hero-eyebrow"><span class="dot"></span> Latest · In the Media</span>
             <h2 style="font-family:'Playfair Display',serif;font-size:1.7rem;line-height:1.25;margin:0.7rem 0 0.6rem;color:var(--ink);">Tough Contest Expected for General Secretary</h2>
             <p style="max-width:62ch;color:var(--ink-2);line-height:1.75;margin:0;">Covering the Karachi Bar Association elections on 19 December, media coverage reports a tough contest between Barrister Fayaz Ali Metlo and Muhammad Saeed Shahzad for the office of General Secretary, with Imran Aziz and Muhammad Masood Khan Mandokhail also in the race.</p>
+            <p style="margin:0.75rem 0 0;font-weight:800;color:#c0272d;">Election Day: Saturday, 19 December &middot; <span id="ecd"></span></p>
             <div class="support-actions" style="justify-content:flex-start;margin-top:1.1rem;">
               <a class="btn btn-dark" href="/election-2027.html#media">Read the Coverage</a>
               <a class="btn btn-wa" href="https://wa.me/?text=A%20tough%20contest%20is%20expected%20between%20Barrister%20Fayaz%20Ali%20Metlo%20and%20Muhammad%20Saeed%20Shahzad%20for%20General%20Secretary%2C%20Karachi%20Bar%20Association%2C%20in%20the%20KBA%20elections%20on%2019%20December.%20Read%20the%20coverage%3A%20https%3A%2F%2Fwww.barristerfayazalimetlo.com%2Felection-2027.html" target="_blank" rel="noopener">Share on WhatsApp</a>
@@ -1211,5 +1212,8 @@
         
       
     <script src="assets/js/main.js?v=5" defer></script>
+<script>
+(function(){var t=new Date('2026-12-19T08:00:00+05:00').getTime();function u(){var el=document.getElementById('ecd');if(!el)return;var d=t-Date.now();if(d<=0){el.textContent='Election Day is here. Vote today.';return;}var dd=Math.floor(d/86400000),hh=Math.floor(d%86400000/3600000),mm=Math.floor(d%3600000/60000),ss=Math.floor(d%60000/1000);el.textContent=dd+' Days : '+String(hh).padStart(2,'0')+' Hrs : '+String(mm).padStart(2,'0')+' Min : '+String(ss).padStart(2,'0')+' Sec left';}u();setInterval(u,1000);})();
+</script>
 </body>
 </html>

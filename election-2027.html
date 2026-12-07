@@ -106,6 +106,10 @@
         <section class="block" id="media" style="padding-top:1.6rem;">
           <div class="wrap"><div style="background:#fdf6ee;border:1px solid #e7ded2;border-left:6px solid var(--red);border-radius:16px;padding:1.5rem 1.5rem 0.4rem;box-shadow:var(--shadow);">
             <div class="sec-head"><span class="sec-no">no. 1</span><span class="kicker">In the Media · Latest Coverage</span></div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;margin:0.1rem 0 0.5rem;">
+              <span style="background:#c0272d;color:#fff;font-weight:800;font-size:0.78rem;letter-spacing:0.12em;padding:0.38rem 0.85rem;border-radius:999px;">&#9679; LATEST UPDATE</span>
+              <span style="background:#111827;color:#fff;font-weight:700;font-size:0.85rem;padding:0.38rem 0.85rem;border-radius:999px;">Election Day: Saturday, 19 December &middot; <span id="ecd"></span></span>
+            </div>
             <h2 class="title" data-reveal>Media <em>Coverage</em></h2>
             <div data-reveal style="max-width:62ch;color:var(--ink-2);font-size:1rem;line-height:1.8;">
               <p><strong style="color:var(--ink);">Indus TV Digital</strong> covered the coming Karachi Bar Association elections on its Facebook page on 7 December 2026, reporting a tough contest between Barrister Fayaz Ali Metlo and Muhammad Saeed Shahzad for the office of General Secretary. The post, written in Sindhi, reads:</p>
@@ -115,6 +119,7 @@
               <p><a href="https://www.facebook.com/share/p/153Xyr6y7JZ/" target="_blank" rel="noopener">See the original post on Facebook</a></p>
               <div class="support-actions" style="justify-content:flex-start;">
                 <a class="btn btn-wa" href="https://wa.me/?text=A%20tough%20contest%20is%20expected%20between%20Barrister%20Fayaz%20Ali%20Metlo%20and%20Muhammad%20Saeed%20Shahzad%20for%20General%20Secretary%2C%20Karachi%20Bar%20Association%2C%20in%20the%20KBA%20elections%20on%2019%20December.%20Read%20the%20coverage%3A%20https%3A%2F%2Fwww.barristerfayazalimetlo.com%2Felection-2027.html" target="_blank" rel="noopener">Share on WhatsApp</a>
+                <a class="btn btn-outline" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.barristerfayazalimetlo.com%2Felection-2027.html" target="_blank" rel="noopener">Share on Facebook</a>
                 <a class="btn btn-outline" href="https://www.facebook.com/share/p/153Xyr6y7JZ/" target="_blank" rel="noopener">View on Facebook</a>
               </div>
             </div>
@@ -123,6 +128,11 @@
               <img src="assets/img/media-coverage-kba-elections.webp" alt="News graphic for the Karachi Bar Association elections on 19 December, showing Barrister Fayaz Ali Metlo and Muhammad Saeed Shahzad, with Sindhi text reporting an expected tough contest between them for the office of General Secretary" width="1920" height="1735" loading="lazy" />
               <figcaption class="hand">Fayaz Metlo and Saeed Shahzad, the expected contest for General Secretary</figcaption>
             </figure>
+            <div style="margin:1.6rem 0 1rem;background:#111827;border-radius:14px;padding:1.1rem 1.2rem;display:flex;flex-wrap:wrap;gap:0.8rem;align-items:center;justify-content:space-between;">
+              <div style="color:#fff;font-weight:800;font-size:1.05rem;">Serial No. 1 on the Final List &middot; Vote Barrister Fayaz Ali Metlo on Saturday, 19 December</div>
+              <a class="btn btn-red" href="tel:+923362404060">Call the Campaign</a>
+            </div>
+            <p style="font-size:0.9rem;color:var(--ink-2);margin:0 0 1rem;">More coverage: watch his <a href="videos.html">interviews and election transmissions</a>.</p>
           </div></div>
         </section>
         <div class="ajrak-strip" aria-hidden="true"></div>
@@ -296,5 +306,8 @@
         
       
     <script src="assets/js/main.js?v=5" defer></script>
+<script>
+(function(){var t=new Date('2026-12-19T08:00:00+05:00').getTime();function u(){var el=document.getElementById('ecd');if(!el)return;var d=t-Date.now();if(d<=0){el.textContent='Election Day is here. Vote today.';return;}var dd=Math.floor(d/86400000),hh=Math.floor(d%86400000/3600000),mm=Math.floor(d%3600000/60000),ss=Math.floor(d%60000/1000);el.textContent=dd+' Days : '+String(hh).padStart(2,'0')+' Hrs : '+String(mm).padStart(2,'0')+' Min : '+String(ss).padStart(2,'0')+' Sec left';}u();setInterval(u,1000);})();
+</script>
 </body>
 </html>
