@@ -76,6 +76,7 @@
           <a href="/#record">Court Record</a>
           <a class="nav-cta" href="/#campaign">The Campaign</a>
         </nav>
+          <div style="margin:0.5rem 0 0.2rem;display:flex;gap:0.5rem;"><button type="button" class="btn btn-dark" id="btnEn" style="padding:0.42rem 0.95rem;">English</button><button type="button" class="btn btn-outline" id="btnUr" style="padding:0.42rem 0.95rem;">&#1575;&#1585;&#1583;&#1608;</button></div>
         <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
       </div>
       <div class="mobile-menu" id="mobileMenu">
@@ -91,6 +92,7 @@
       </div>
     </header>
       <main id="top">
+      <div style="background:#111827;color:#fff;text-align:center;font-weight:800;font-size:0.92rem;padding:0.55rem 1rem;letter-spacing:0.03em;">Election Day: Saturday, 19 December &middot; <span class="ecd"></span></div>
       <style>
       .ticker{overflow:hidden;background:#c0272d;color:#fff;white-space:nowrap;}
       .ticker-track{display:inline-block;padding:0.55rem 0;font-weight:800;letter-spacing:0.05em;font-size:0.9rem;animation:tickmove 30s linear infinite;will-change:transform;}
@@ -102,8 +104,8 @@
         <div class="wrap" style="padding-top:2.4rem;">
           <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="c-sep">›</span><span class="c-cur">KBA Elections 2027</span></nav>
           <span class="hero-eyebrow"><span class="dot"></span> Karachi Bar Association · General Elections 2027</span>
-          <h1 class="title" style="margin-top:0.8rem;">Fayaz Ali Metlo for <em>General Secretary</em></h1>
-          <p class="lede" style="max-width:62ch;">Kindly consider Barrister Fayaz Ali Metlo for the office of General Secretary, Karachi Bar Association. The final list of candidates for the General Elections of KBA 2027 is out, and for General Secretary his name stands at Serial No. 1, marked with the red vote stamp.</p>
+          <h1 class="title" id="lgTitle" style="margin-top:0.8rem;">Fayaz Ali Metlo for <em>General Secretary</em></h1>
+          <p class="lede" id="lgLede" style="max-width:62ch;">Kindly consider Barrister Fayaz Ali Metlo for the office of General Secretary, Karachi Bar Association. The final list of candidates for the General Elections of KBA 2027 is out, and for General Secretary his name stands at Serial No. 1, marked with the red vote stamp.</p>
           <div class="support-actions">
             <button class="btn btn-dark" type="button" data-lightbox="assets/img/kba-elections-2027-general-secretary-final-candidates-list.webp" data-caption="Kindly consider Barrister Fayaz Ali Metlo for the office of General Secretary, Karachi Bar Association. Final list of candidates, KBA Elections 2027: Serial No. 1 for General Secretary">View the Final Candidates List</button>
             <a class="btn btn-wa" href="https://wa.me/?text=Kindly%20consider%20Barrister%20Fayaz%20Ali%20Metlo%20for%20the%20office%20of%20General%20Secretary%2C%20Karachi%20Bar%20Association%2C%20KBA%20Elections%202027.%20He%20is%20Serial%20No.%201%20on%20the%20final%20list.%20See%20his%20profile%3A%20https%3A%2F%2Fwww.barristerfayazalimetlo.com%2F" target="_blank" rel="noopener">Share on WhatsApp</a>
@@ -115,9 +117,9 @@
             <div class="sec-head"><span class="sec-no">no. 1</span><span class="kicker">In the Media · Latest Coverage</span></div>
             <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;margin:0.1rem 0 0.5rem;">
               <span style="background:#c0272d;color:#fff;font-weight:800;font-size:0.78rem;letter-spacing:0.12em;padding:0.38rem 0.85rem;border-radius:999px;">&#9679; LATEST UPDATE</span>
-              <span style="background:#111827;color:#fff;font-weight:700;font-size:0.85rem;padding:0.38rem 0.85rem;border-radius:999px;">Election Day: Saturday, 19 December &middot; <span id="ecd"></span></span>
+              <span style="background:#111827;color:#fff;font-weight:700;font-size:0.85rem;padding:0.38rem 0.85rem;border-radius:999px;">Election Day: Saturday, 19 December &middot; <span class="ecd"></span></span>
             </div>
-            <h2 class="title" data-reveal>Media <em>Coverage</em></h2>
+            <h2 class="title" id="lgMedia" data-reveal>Media <em>Coverage</em></h2>
             <div data-reveal style="max-width:62ch;color:var(--ink-2);font-size:1rem;line-height:1.8;">
               <p><strong style="color:var(--ink);">Indus TV Digital</strong> covered the coming Karachi Bar Association elections on its Facebook page on 7 December 2026, reporting a tough contest between Barrister Fayaz Ali Metlo and Muhammad Saeed Shahzad for the office of General Secretary. The post, written in Sindhi, reads:</p>
               <p lang="sd" dir="rtl" style="text-align:right;background:#fff;border:1px solid #e7ded2;border-right:6px solid var(--red);border-radius:12px;padding:1rem 1.1rem;">ڪراچي بار ايسوسيئيشن جي سالياني چونڊ 19 ڊسمبر تي ٿيندي، جنرل سيڪريٽري جي عهدي لاءِ فياض ميتلو ۽ محمد سعيد شهزاد ۾ سخت مقابلو متوقع آهي، جڏهن ته عمران عزيز ۽ محمد مسعود خان مندوخيل به اميدوار آهن۔</p>
@@ -142,6 +144,28 @@
             </div>
             <p style="font-size:0.9rem;color:var(--ink-2);margin:0 0 1rem;">More coverage: watch his <a href="videos.html">interviews and election transmissions</a>.</p>
           </div></div>
+        </section>
+        <section class="block" id="support-card" style="padding-top:1.6rem;">
+          <div class="wrap">
+            <div style="background:#fff;border:1px solid #e7ded2;border-left:6px solid var(--red);border-radius:16px;padding:1.5rem;box-shadow:var(--shadow);">
+              <div class="sec-head"><span class="kicker">Supporter Card &middot; Live</span></div>
+              <h2 class="title" data-reveal>Make Your <em>Support Card</em></h2>
+              <p style="max-width:62ch;color:var(--ink-2);line-height:1.8;">Type your name and press the button. Your own support card is made on the spot, with your name on the campaign poster. Download it, share it on WhatsApp, and confirm your support with the campaign so your record is saved.</p>
+              <div style="display:flex;flex-wrap:wrap;gap:0.7rem;align-items:center;margin-top:1rem;">
+                <input id="supName" type="text" placeholder="Your name" maxlength="40" style="flex:1;min-width:220px;padding:0.8rem 1rem;border:1px solid #d8cfc2;border-radius:12px;font-size:1rem;" />
+                <button class="btn btn-red" type="button" id="makeCard">Make My Card</button>
+              </div>
+              <div id="cardOut" style="margin-top:1.2rem;display:none;">
+                <img id="cardImg" alt="Your support card for Barrister Fayaz Ali Metlo" style="max-width:400px;width:100%;border-radius:14px;box-shadow:var(--shadow);" />
+                <div class="support-actions" style="justify-content:flex-start;margin-top:0.9rem;">
+                  <a class="btn btn-dark" id="dlCard" download="fayaz-metlo-support-card.png">Download Card</a>
+                  <a class="btn btn-wa" id="waCard" target="_blank" rel="noopener">Share on WhatsApp</a>
+                  <a class="btn btn-outline" id="cfCard" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+                </div>
+                <p id="savedNote" style="font-size:0.88rem;color:var(--ink-2);margin-top:0.6rem;"></p>
+              </div>
+            </div>
+          </div>
         </section>
         <div class="ajrak-strip" aria-hidden="true"></div>
         <section class="block" style="padding-top:1.6rem;">
@@ -315,7 +339,53 @@
       
     <script src="assets/js/main.js?v=5" defer></script>
 <script>
-(function(){var t=new Date('2026-12-19T08:00:00+05:00').getTime();function u(){var el=document.getElementById('ecd');if(!el)return;var d=t-Date.now();if(d<=0){el.textContent='Election Day is here. Vote today.';return;}var dd=Math.floor(d/86400000),hh=Math.floor(d%86400000/3600000),mm=Math.floor(d%3600000/60000),ss=Math.floor(d%60000/1000);el.textContent=dd+' Days : '+String(hh).padStart(2,'0')+' Hrs : '+String(mm).padStart(2,'0')+' Min : '+String(ss).padStart(2,'0')+' Sec left';}u();setInterval(u,1000);})();
+(function(){var t=new Date('2026-12-19T08:00:00+05:00').getTime();function u(){var els=document.querySelectorAll('.ecd');if(!els.length)return;var d=t-Date.now();var s;if(d<=0){s='Election Day is here. Vote today.';}else{var dd=Math.floor(d/86400000),hh=Math.floor(d%86400000/3600000),mm=Math.floor(d%3600000/60000),ss=Math.floor(d%60000/1000);s=dd+' Days : '+String(hh).padStart(2,'0')+' Hrs : '+String(mm).padStart(2,'0')+' Min : '+String(ss).padStart(2,'0')+' Sec left';}for(var i=0;i<els.length;i++){els[i].textContent=s;}}u();setInterval(u,1000);})();
+</script>
+<script>
+(function(){
+var btn=document.getElementById('makeCard');if(!btn)return;
+btn.addEventListener('click',function(){
+var name=(document.getElementById('supName').value||'').trim();
+if(!name){alert('Please type your name first.');return;}
+var img=new Image();
+img.onload=function(){
+var c=document.createElement('canvas');c.width=1080;c.height=1360;var x=c.getContext('2d');
+x.fillStyle='#fdf6ee';x.fillRect(0,0,1080,1360);
+x.drawImage(img,0,0,1080,1091);
+x.fillStyle='#111827';x.fillRect(0,1091,1080,269);
+x.fillStyle='#c0272d';x.fillRect(0,1091,1080,8);
+x.textAlign='center';
+x.fillStyle='#f5c542';x.font='800 44px Arial';x.fillText('I SUPPORT',540,1168);
+x.fillStyle='#ffffff';x.font='800 56px Arial';x.fillText(name.toUpperCase().slice(0,26),540,1238);
+x.fillStyle='#e8e2d6';x.font='400 29px Arial';x.fillText('Serial No. 1 \u00B7 Election Day: Saturday, 19 December',540,1292);
+x.fillStyle='#9aa3ad';x.font='400 25px Arial';x.fillText('barristerfayazalimetlo.com',540,1332);
+var url=c.toDataURL('image/png');
+document.getElementById('cardImg').src=url;
+document.getElementById('dlCard').href=url;
+document.getElementById('waCard').href='https://wa.me/?text='+encodeURIComponent('I support Barrister Fayaz Ali Metlo for General Secretary, Karachi Bar Association. Serial No. 1. Election Day: Saturday, 19 December. https://www.barristerfayazalimetlo.com/election-2027.html');
+document.getElementById('cfCard').href='https://wa.me/923362404060?text='+encodeURIComponent('Assalam-o-Alaikum, I support Barrister Fayaz Ali Metlo for General Secretary, KBA Elections 2027. My name is '+name+'.');
+try{var arr=JSON.parse(localStorage.getItem('fm_supporters')||'[]');arr.push({name:name,at:new Date().toISOString()});localStorage.setItem('fm_supporters',JSON.stringify(arr));}catch(e){}
+document.getElementById('cardOut').style.display='block';
+document.getElementById('savedNote').textContent='Record saved on this device. To confirm your support with the campaign, tap Confirm on WhatsApp.';
+};
+img.src='assets/img/fayaz-metlo-campaign-poster.webp';
+});
+})();
+</script>
+<script>
+(function(){
+var T={
+title:{en:'Fayaz Ali Metlo for <em>General Secretary</em>',ur:'\u0641\u06CC\u0627\u0636 \u0639\u0644\u06CC \u0645\u06CC\u062A\u0644\u0648 \u0628\u0631\u0627\u0626\u06D2 <em>\u062C\u0646\u0631\u0644 \u0633\u06CC\u06A9\u0631\u06CC\u0679\u0631\u06CC</em>'},
+lede:{en:'Kindly consider Barrister Fayaz Ali Metlo for the office of General Secretary, Karachi Bar Association. The final list of candidates for the General Elections of KBA 2027 is out, and for General Secretary his name stands at Serial No. 1, marked with the red vote stamp.',ur:'\u0628\u0631\u0627\u0626\u06D2 \u06A9\u0631\u0645 \u0628\u06CC\u0631\u0633\u0679\u0631 \u0641\u06CC\u0627\u0636 \u0639\u0644\u06CC \u0645\u06CC\u062A\u0644\u0648 \u06A9\u0648 \u06A9\u0631\u0627\u0686\u06CC \u0628\u0627\u0631 \u0627\u06CC\u0633\u0648\u0633\u06CC \u0627\u06CC\u0634\u0646 \u06A9\u06D2 \u062C\u0646\u0631\u0644 \u0633\u06CC\u06A9\u0631\u06CC\u0679\u0631\u06CC \u06A9\u06D2 \u0639\u06C1\u062F\u06D2 \u06A9\u06D2 \u0644\u06CC\u06D2 \u0645\u0646\u062A\u062E\u0628 \u06A9\u0631\u06CC\u06BA\u06D4 \u06A9\u06D2 \u0628\u06CC \u0627\u06D2 \u0627\u0646\u062A\u062E\u0627\u0628\u0627\u062A 2027 \u06A9\u06D2 \u0627\u0645\u06CC\u062F\u0648\u0627\u0631\u0648\u06BA \u06A9\u06CC \u062D\u062A\u0645\u06CC \u0641\u06C1\u0631\u0633\u062A \u0622 \u0686\u06A9\u06CC \u06C1\u06D2\u060C \u0627\u0648\u0631 \u062C\u0646\u0631\u0644 \u0633\u06CC\u06A9\u0631\u06CC\u0679\u0631\u06CC \u06A9\u06D2 \u0644\u06CC\u06D2 \u0627\u0646 \u06A9\u0627 \u0646\u0627\u0645 \u0633\u06CC\u0631\u06CC\u0644 \u0646\u0645\u0628\u0631 1 \u067E\u0631 \u06C1\u06D2\u06D4'},
+media:{en:'Media <em>Coverage</em>',ur:'\u0645\u06CC\u0688\u06CC\u0627 <em>\u06A9\u0648\u0631\u06CC\u062C</em>'}};
+function setL(l){var t=document.getElementById('lgTitle'),d=document.getElementById('lgLede'),m=document.getElementById('lgMedia');
+if(t){t.innerHTML=T.title[l];t.dir=(l==='ur'?'rtl':'ltr');}
+if(d){d.textContent=T.lede[l];d.dir=(l==='ur'?'rtl':'ltr');d.style.textAlign=(l==='ur'?'right':'left');}
+if(m){m.innerHTML=T.media[l];}}
+var bE=document.getElementById('btnEn'),bU=document.getElementById('btnUr');
+if(bE){bE.addEventListener('click',function(){setL('en');});}
+if(bU){bU.addEventListener('click',function(){setL('ur');});}
+})();
 </script>
 </body>
 </html>
