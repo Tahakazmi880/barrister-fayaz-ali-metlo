@@ -323,6 +323,7 @@
       </div>
     </header>
       <main id="top">
+      <div style="background:#111827;color:#fff;text-align:center;font-weight:800;font-size:0.92rem;padding:0.55rem 1rem;letter-spacing:0.03em;">Election Day: Saturday, 19 December &middot; <span class="ecd"></span></div>
         <div class="ajrak-strip" aria-hidden="true"></div>
         <div class="wrap" style="padding-top:2.4rem;">
           <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="c-sep">›</span><span class="c-cur">Videos &amp; Events</span></nav>
@@ -787,5 +788,8 @@
         
       
     <script src="assets/js/main.js?v=5" defer></script>
+<script>
+(function(){var t=new Date('2026-12-19T08:00:00+05:00').getTime();function u(){var els=document.querySelectorAll('.ecd');if(!els.length)return;var d=t-Date.now();var s;if(d<=0){s='Election Day is here. Vote today.';}else{var dd=Math.floor(d/86400000),hh=Math.floor(d%86400000/3600000),mm=Math.floor(d%3600000/60000),ss=Math.floor(d%60000/1000);s=dd+' Days : '+String(hh).padStart(2,'0')+' Hrs : '+String(mm).padStart(2,'0')+' Min : '+String(ss).padStart(2,'0')+' Sec left';}for(var i=0;i<els.length;i++){els[i].textContent=s;}}u();setInterval(u,1000);})();
+</script>
 </body>
 </html>
